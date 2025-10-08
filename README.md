@@ -1,6 +1,6 @@
 **🌟 Overview**
 
-This project explores Human Activity Recognition (HAR) using sensory data from a smart home environment, specifically the CASAS Cairo Dataset. We implement and compare three distinct Deep Learning architectures—LSTM (Long Short-Term Memory), CNN (Convolutional Neural Network), and a sophisticated Bi-LSTM with Attention Mechanism—to evaluate their performance in recognizing complex, sequential human activities.
+This project explores Human Activity Recognition (HAR) using sensory data from a smart home environment, specifically the CASAS Cairo Dataset. I implement and compare three distinct Deep Learning architectures—LSTM (Long Short-Term Memory), CNN (Convolutional Neural Network), and a sophisticated Bi-LSTM with Attention Mechanism—to evaluate their performance in recognizing complex, sequential human activities.
 
 The primary goal is to demonstrate the advantages of incorporating the Attention Mechanism in recurrent neural networks for time series analysis, specifically focusing on improved performance and model interpretability.
 
