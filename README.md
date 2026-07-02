@@ -1,11 +1,11 @@
-**🌟 Overview**
+**Overview**
 
 This project explores Human Activity Recognition (HAR) using sensory data from a smart home environment, specifically the CASAS Cairo Dataset. I implement and compare three distinct Deep Learning architectures—LSTM (Long Short-Term Memory), CNN (Convolutional Neural Network), and a sophisticated Bi-LSTM with Attention Mechanism—to evaluate their performance in recognizing complex, sequential human activities.
 
 The primary goal is to demonstrate the advantages of incorporating the Attention Mechanism in recurrent neural networks for time series analysis, specifically focusing on improved performance and model interpretability.
 
 
-**🚀 Key Features**
+**Key Features**
 
 Comparative Analysis: Systematic comparison of LSTM, CNN, and Bi-LSTM with Attention models on HAR task.
 
@@ -24,7 +24,7 @@ Activity Mapping for Imbalance: Utilized activity mapping to mitigate dataset im
 Interpretability: Visualization of Attention Weights to explain which sensor events the model prioritized when making a prediction.
 
 
-**💡 Motivations & Contributions**
+**Motivations & Contributions**
 
 The motivation stems from the challenges of analyzing complex, long-term temporal dependencies in raw, noisy sensor data.
 
@@ -37,7 +37,7 @@ Demonstration of superior performance in key classification metrics (Precision, 
 Enhancement of model interpretability through the visualization of attention weights, offering insights into temporal feature relevance.
 
 
-**🛠️ Project Structure & Approach**
+**Project Structure & Approach**
 
 The project is structured around three main experimental approaches:
 
@@ -62,7 +62,7 @@ Architecture: Input → Bidirectional LSTM → Dropout → AttentionLayer → De
 Result: This approach yielded the most significant performance improvement and provided critical interpretability through attention weights visualization.
 
 
-**🗃️ Datasets**
+**Datasets**
 
 The project utilizes the Cairo Dataset from the CASAS (Center for Advanced Studies in Adaptive Systems) smart home collection, which includes streams of:
 
@@ -73,14 +73,14 @@ Temperature Sensors (Txx): Recording numerical temperature values.
 Activity Annotations: Original 14 daily activities (e.g., Breakfast, R2 take medicine).
 
 
-**📊 Results Summary**
+**Results Summary**
 
 The Bi-LSTM with Attention Mechanism provided the best overall performance, confirming the hypothesis that dynamically weighted temporal dependencies are crucial for HAR tasks in complex, unstructured environments.
 
 (Detailed metrics, per-class performance, and Confusion Matrices are available in the attached notebooks and project thesis.)
 
 
-**⚙️ Dependencies**
+**Dependencies**
 The project uses common Python libraries for data science and deep learning:
 
 numpy
@@ -96,7 +96,7 @@ matplotlib
 seaborn
 
 
-**📝 Future Work**
+**Future Work**
 
 Testing the generalizability of the proposed model on other CASAS datasets.
 
